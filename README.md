@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **15 / 328** programs.
+Solved **16 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 15 | 50 |
+| Phase 1: Python Foundations | 16 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -32,3 +32,4 @@ Solved **15 / 328** programs.
 - [#13 Find Quotient and Remainder](./phase1/t1_1_variables_data_types_opera/013_13_find_quotient_and_remainder.py) — *Beginner*
 - [#14 Calculate Average of Three Numbers](./phase1/t1_1_variables_data_types_opera/014_14_calculate_average_of_three_numbers.py) — *Beginner*
 - [#15 Convert Kilometers into Meters](./phase1/t1_1_variables_data_types_opera/015_15_convert_kilometers_into_meters.py) — *Beginner*
+- [#16 Even or Odd](./phase1/t2_2_conditional_statements_16_/016_16_even_or_odd.py) — *Beginner*
