@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **12 / 328** programs.
+Solved **13 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 12 | 50 |
+| Phase 1: Python Foundations | 13 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -29,3 +29,4 @@ Solved **12 / 328** programs.
 - [#10 Calculate Simple Interest](./phase1/t1_1_variables_data_types_opera/010_10_calculate_simple_interest.py) — *Beginner*
 - [#11 Calculate Area of a Circle](./phase1/t1_1_variables_data_types_opera/011_11_calculate_area_of_a_circle.py) — *Beginner*
 - [#12 Convert Minutes into Hours and Minutes](./phase1/t1_1_variables_data_types_opera/012_12_convert_minutes_into_hours_and_minutes.py) — *Beginner*
+- [#13 Find Quotient and Remainder](./phase1/t1_1_variables_data_types_opera/013_13_find_quotient_and_remainder.py) — *Beginner*
