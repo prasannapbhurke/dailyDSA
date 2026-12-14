@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **37 / 328** programs.
+Solved **38 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 37 | 50 |
+| Phase 1: Python Foundations | 38 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -54,3 +54,4 @@ Solved **37 / 328** programs.
 - [#35 Sum of First N Numbers](./phase1/t3_3_loops_31_50/035_35_sum_of_first_n_numbers.py) — *Beginner*
 - [#36 Multiplication Table](./phase1/t3_3_loops_31_50/036_36_multiplication_table.py) — *Beginner*
 - [#37 Factorial of a Number](./phase1/t3_3_loops_31_50/037_37_factorial_of_a_number.py) — *Easy*
+- [#38 Count Digits in a Number](./phase1/t3_3_loops_31_50/038_38_count_digits_in_a_number.py) — *Easy*
