@@ -1,0 +1,28 @@
+# Python + DSA Practice Portfolio
+
+**Learner:** prasannapbhurke
+Solved **9 / 328** programs.
+
+## Progress by Phase
+
+| Phase | Completed | Total |
+| --- | ---: | ---: |
+| Phase 1: Python Foundations | 9 | 50 |
+| Phase 2: Patterns & Functions | 0 | 25 |
+| Phase 3: Python Data Structures | 0 | 57 |
+| Phase 4: DSA Complexity & Sorting | 0 | 52 |
+| Phase 5: Core DSA Structures | 0 | 56 |
+| Phase 6: Advanced DSA | 0 | 64 |
+| Phase 7: Interview Prep & Projects | 0 | 24 |
+
+## Solved Programs
+
+- [#1 Print Hello World](./phase1/t1_1_variables_data_types_opera/001_1_print_hello_world.py) — *Beginner*
+- [#2 Add Two Numbers](./phase1/t1_1_variables_data_types_opera/002_2_add_two_numbers.py) — *Beginner*
+- [#3 Subtract Two Numbers](./phase1/t1_1_variables_data_types_opera/003_3_subtract_two_numbers.py) — *Beginner*
+- [#4 Multiply Two Numbers](./phase1/t1_1_variables_data_types_opera/004_4_multiply_two_numbers.py) — *Beginner*
+- [#5 Divide Two Numbers](./phase1/t1_1_variables_data_types_opera/005_5_divide_two_numbers.py) — *Beginner*
+- [#6 Find Square of a Number](./phase1/t1_1_variables_data_types_opera/006_6_find_square_of_a_number.py) — *Beginner*
+- [#7 Find Cube of a Number](./phase1/t1_1_variables_data_types_opera/007_7_find_cube_of_a_number.py) — *Beginner*
+- [#8 Swap Two Numbers](./phase1/t1_1_variables_data_types_opera/008_8_swap_two_numbers.py) — *Beginner*
+- [#9 Convert Celsius to Fahrenheit](./phase1/t1_1_variables_data_types_opera/009_9_convert_celsius_to_fahrenheit.py) — *Beginner*
