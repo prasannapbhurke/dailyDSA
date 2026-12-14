@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **25 / 328** programs.
+Solved **26 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 25 | 50 |
+| Phase 1: Python Foundations | 26 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -42,3 +42,4 @@ Solved **25 / 328** programs.
 - [#23 Check Vowel or Consonant](./phase1/t2_2_conditional_statements_16_/023_23_check_vowel_or_consonant.py) — *Beginner*
 - [#24 Check Alphabet, Digit or Special Character](./phase1/t2_2_conditional_statements_16_/024_24_check_alphabet_digit_or_special_character.py) — *Easy*
 - [#25 Grade Calculator](./phase1/t2_2_conditional_statements_16_/025_25_grade_calculator.py) — *Easy*
+- [#26 Voting Eligibility](./phase1/t2_2_conditional_statements_16_/026_26_voting_eligibility.py) — *Beginner*
