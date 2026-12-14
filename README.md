@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **27 / 328** programs.
+Solved **28 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 27 | 50 |
+| Phase 1: Python Foundations | 28 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -44,3 +44,4 @@ Solved **27 / 328** programs.
 - [#25 Grade Calculator](./phase1/t2_2_conditional_statements_16_/025_25_grade_calculator.py) — *Easy*
 - [#26 Voting Eligibility](./phase1/t2_2_conditional_statements_16_/026_26_voting_eligibility.py) — *Beginner*
 - [#27 Check Triangle Validity](./phase1/t2_2_conditional_statements_16_/027_27_check_triangle_validity.py) — *Easy*
+- [#28 Identify Triangle Type](./phase1/t2_2_conditional_statements_16_/028_28_identify_triangle_type.py) — *Easy*
