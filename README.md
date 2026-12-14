@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **9 / 328** programs.
+Solved **10 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 9 | 50 |
+| Phase 1: Python Foundations | 10 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -26,3 +26,4 @@ Solved **9 / 328** programs.
 - [#7 Find Cube of a Number](./phase1/t1_1_variables_data_types_opera/007_7_find_cube_of_a_number.py) — *Beginner*
 - [#8 Swap Two Numbers](./phase1/t1_1_variables_data_types_opera/008_8_swap_two_numbers.py) — *Beginner*
 - [#9 Convert Celsius to Fahrenheit](./phase1/t1_1_variables_data_types_opera/009_9_convert_celsius_to_fahrenheit.py) — *Beginner*
+- [#10 Calculate Simple Interest](./phase1/t1_1_variables_data_types_opera/010_10_calculate_simple_interest.py) — *Beginner*
