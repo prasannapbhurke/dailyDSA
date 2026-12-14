@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **29 / 328** programs.
+Solved **30 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 29 | 50 |
+| Phase 1: Python Foundations | 30 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -46,3 +46,4 @@ Solved **29 / 328** programs.
 - [#27 Check Triangle Validity](./phase1/t2_2_conditional_statements_16_/027_27_check_triangle_validity.py) — *Easy*
 - [#28 Identify Triangle Type](./phase1/t2_2_conditional_statements_16_/028_28_identify_triangle_type.py) — *Easy*
 - [#29 Electricity Bill Calculator](./phase1/t2_2_conditional_statements_16_/029_29_electricity_bill_calculator.py) — *Medium*
+- [#30 Simple Calculator Using Conditions](./phase1/t2_2_conditional_statements_16_/030_30_simple_calculator_using_conditions.py) — *Easy*
