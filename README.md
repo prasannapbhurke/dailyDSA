@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **18 / 328** programs.
+Solved **19 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 18 | 50 |
+| Phase 1: Python Foundations | 19 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -35,3 +35,4 @@ Solved **18 / 328** programs.
 - [#16 Even or Odd](./phase1/t2_2_conditional_statements_16_/016_16_even_or_odd.py) — *Beginner*
 - [#17 Positive, Negative or Zero](./phase1/t2_2_conditional_statements_16_/017_17_positive_negative_or_zero.py) — *Beginner*
 - [#18 Largest of Two Numbers](./phase1/t2_2_conditional_statements_16_/018_18_largest_of_two_numbers.py) — *Beginner*
+- [#19 Largest of Three Numbers](./phase1/t2_2_conditional_statements_16_/019_19_largest_of_three_numbers.py) — *Easy*
