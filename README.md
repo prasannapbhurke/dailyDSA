@@ -1,14 +1,14 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **53 / 328** programs.
+Solved **54 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
 | Phase 1: Python Foundations | 50 | 50 |
-| Phase 2: Patterns & Functions | 3 | 25 |
+| Phase 2: Patterns & Functions | 4 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
 | Phase 5: Core DSA Structures | 0 | 56 |
@@ -70,3 +70,4 @@ Solved **53 / 328** programs.
 - [#51 Right Triangle Star Pattern](./phase2/t4_4_pattern_programming_51_64/051_51_right_triangle_star_pattern.py) — *Beginner*
 - [#52 Inverted Right Triangle](./phase2/t4_4_pattern_programming_51_64/052_52_inverted_right_triangle.py) — *Beginner*
 - [#53 Pyramid Star Pattern](./phase2/t4_4_pattern_programming_51_64/053_53_pyramid_star_pattern.py) — *Easy*
+- [#65 Function to Add Two Numbers](./phase2/t5_5_functions_65_75/065_65_function_to_add_two_numbers.py) — *Beginner*
