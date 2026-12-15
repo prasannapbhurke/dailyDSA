@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **49 / 328** programs.
+Solved **50 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 49 | 50 |
+| Phase 1: Python Foundations | 50 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -66,3 +66,4 @@ Solved **49 / 328** programs.
 - [#47 Find LCM](./phase1/t3_3_loops_31_50/047_47_find_lcm.py) — *Medium*
 - [#48 Find Power Without Using **](./phase1/t3_3_loops_31_50/048_48_find_power_without_using.py) — *Easy*
 - [#49 Print All Factors of a Number](./phase1/t3_3_loops_31_50/049_49_print_all_factors_of_a_number.py) — *Easy*
+- [#50 Calculate Product of Digits](./phase1/t3_3_loops_31_50/050_50_calculate_product_of_digits.py) — *Easy*
