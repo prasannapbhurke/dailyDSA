@@ -1,14 +1,14 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **60 / 328** programs.
+Solved **61 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
 | Phase 1: Python Foundations | 50 | 50 |
-| Phase 2: Patterns & Functions | 10 | 25 |
+| Phase 2: Patterns & Functions | 11 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
 | Phase 5: Core DSA Structures | 0 | 56 |
@@ -77,3 +77,4 @@ Solved **60 / 328** programs.
 - [#69 Function to Check Prime Number](./phase2/t5_5_functions_65_75/069_69_function_to_check_prime_number.py) — *Easy*
 - [#70 Function to Reverse a Number](./phase2/t5_5_functions_65_75/070_70_function_to_reverse_a_number.py) — *Easy*
 - [#71 Function to Check Palindrome](./phase2/t5_5_functions_65_75/071_71_function_to_check_palindrome.py) — *Easy*
+- [#72 Function to Calculate Power](./phase2/t5_5_functions_65_75/072_72_function_to_calculate_power.py) — *Easy*
