@@ -1,14 +1,14 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **56 / 328** programs.
+Solved **57 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
 | Phase 1: Python Foundations | 50 | 50 |
-| Phase 2: Patterns & Functions | 6 | 25 |
+| Phase 2: Patterns & Functions | 7 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
 | Phase 5: Core DSA Structures | 0 | 56 |
@@ -73,3 +73,4 @@ Solved **56 / 328** programs.
 - [#65 Function to Add Two Numbers](./phase2/t5_5_functions_65_75/065_65_function_to_add_two_numbers.py) — *Beginner*
 - [#66 Function to Find Even or Odd](./phase2/t5_5_functions_65_75/066_66_function_to_find_even_or_odd.py) — *Beginner*
 - [#67 Function to Find Maximum of Three Numbers](./phase2/t5_5_functions_65_75/067_67_function_to_find_maximum_of_three_numbers.py) — *Easy*
+- [#68 Function to Calculate Factorial](./phase2/t5_5_functions_65_75/068_68_function_to_calculate_factorial.py) — *Easy*
