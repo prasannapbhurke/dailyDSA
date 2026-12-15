@@ -1,13 +1,13 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **45 / 328** programs.
+Solved **46 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
-| Phase 1: Python Foundations | 45 | 50 |
+| Phase 1: Python Foundations | 46 | 50 |
 | Phase 2: Patterns & Functions | 0 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
@@ -62,3 +62,4 @@ Solved **45 / 328** programs.
 - [#43 Check Prime Number](./phase1/t3_3_loops_31_50/043_43_check_prime_number.py) — *Easy*
 - [#44 Print Prime Numbers in a Range](./phase1/t3_3_loops_31_50/044_44_print_prime_numbers_in_a_range.py) — *Medium*
 - [#45 Fibonacci Series](./phase1/t3_3_loops_31_50/045_45_fibonacci_series.py) — *Easy*
+- [#46 Find GCD](./phase1/t3_3_loops_31_50/046_46_find_gcd.py) — *Medium*
