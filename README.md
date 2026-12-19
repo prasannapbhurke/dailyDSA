@@ -1,7 +1,7 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **69 / 328** programs.
+Solved **70 / 328** programs.
 
 ## Progress by Phase
 
@@ -9,7 +9,7 @@ Solved **69 / 328** programs.
 | --- | ---: | ---: |
 | Phase 1: Python Foundations | 50 | 50 |
 | Phase 2: Patterns & Functions | 19 | 25 |
-| Phase 3: Python Data Structures | 0 | 57 |
+| Phase 3: Python Data Structures | 1 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
 | Phase 5: Core DSA Structures | 0 | 56 |
 | Phase 6: Advanced DSA | 0 | 64 |
@@ -86,3 +86,4 @@ Solved **69 / 328** programs.
 - [#73 Function to Find GCD](./phase2/t5_5_functions_65_75/073_73_function_to_find_gcd.py) — *Medium*
 - [#74 Function to Calculate Nth Fibonacci](./phase2/t5_5_functions_65_75/074_74_function_to_calculate_nth_fibonacci.py) — *Easy*
 - [#75 Menu-Driven Calculator Using Functions](./phase2/t5_5_functions_65_75/075_75_menu_driven_calculator_using_functions.py) — *Easy*
+- [#76 Create and Print a List](./phase3/t6_6_lists_76_100/076_76_create_and_print_a_list.py) — *Beginner*
