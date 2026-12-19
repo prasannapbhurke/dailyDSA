@@ -1,14 +1,14 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **66 / 328** programs.
+Solved **67 / 328** programs.
 
 ## Progress by Phase
 
 | Phase | Completed | Total |
 | --- | ---: | ---: |
 | Phase 1: Python Foundations | 50 | 50 |
-| Phase 2: Patterns & Functions | 16 | 25 |
+| Phase 2: Patterns & Functions | 17 | 25 |
 | Phase 3: Python Data Structures | 0 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
 | Phase 5: Core DSA Structures | 0 | 56 |
@@ -72,6 +72,7 @@ Solved **66 / 328** programs.
 - [#53 Pyramid Star Pattern](./phase2/t4_4_pattern_programming_51_64/053_53_pyramid_star_pattern.py) — *Easy*
 - [#54 Diamond Star Pattern](./phase2/t4_4_pattern_programming_51_64/054_54_diamond_star_pattern.py) — *Medium*
 - [#55 Square Star Pattern](./phase2/t4_4_pattern_programming_51_64/055_55_square_star_pattern.py) — *Beginner*
+- [#56 Hollow Square Pattern](./phase2/t4_4_pattern_programming_51_64/056_56_hollow_square_pattern.py) — *Easy*
 - [#65 Function to Add Two Numbers](./phase2/t5_5_functions_65_75/065_65_function_to_add_two_numbers.py) — *Beginner*
 - [#66 Function to Find Even or Odd](./phase2/t5_5_functions_65_75/066_66_function_to_find_even_or_odd.py) — *Beginner*
 - [#67 Function to Find Maximum of Three Numbers](./phase2/t5_5_functions_65_75/067_67_function_to_find_maximum_of_three_numbers.py) — *Easy*
