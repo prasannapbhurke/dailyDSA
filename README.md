@@ -1,7 +1,7 @@
 # Python + DSA Practice Portfolio
 
 **Learner:** prasannapbhurke
-Solved **72 / 328** programs.
+Solved **73 / 328** programs.
 
 ## Progress by Phase
 
@@ -9,7 +9,7 @@ Solved **72 / 328** programs.
 | --- | ---: | ---: |
 | Phase 1: Python Foundations | 50 | 50 |
 | Phase 2: Patterns & Functions | 19 | 25 |
-| Phase 3: Python Data Structures | 3 | 57 |
+| Phase 3: Python Data Structures | 4 | 57 |
 | Phase 4: DSA Complexity & Sorting | 0 | 52 |
 | Phase 5: Core DSA Structures | 0 | 56 |
 | Phase 6: Advanced DSA | 0 | 64 |
@@ -89,3 +89,4 @@ Solved **72 / 328** programs.
 - [#76 Create and Print a List](./phase3/t6_6_lists_76_100/076_76_create_and_print_a_list.py) — *Beginner*
 - [#77 Find List Length (Without len)](./phase3/t6_6_lists_76_100/077_77_find_list_length_without_len.py) — *Beginner*
 - [#78 Find Sum of List Elements](./phase3/t6_6_lists_76_100/078_78_find_sum_of_list_elements.py) — *Beginner*
+- [#79 Find Average of List Elements](./phase3/t6_6_lists_76_100/079_79_find_average_of_list_elements.py) — *Beginner*
